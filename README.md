@@ -1,3 +1,5 @@
+![Cloudheim RU — Tosis Projects](banner.png)
+
 # Cloudheim RU — Tosis Projects
 
 Неофициальная русская локализация игры Cloudheim.
